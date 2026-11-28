@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b43p20cjl3oal"]
+
+[ext_resource type="Script" uid="uid://dgomxbjhhnitl" path="res://scenes/monedas.gd" id="1_xqvcj"]
+
+[node name="Monedas" type="Node2D" unique_id=258544671]
+script = ExtResource("1_xqvcj")

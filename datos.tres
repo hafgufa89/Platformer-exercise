@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="DatosPartida" format=3]
+
+[ext_resource type="Script" path="res://resources/datos_partida.gd" id="1_2tu3g"]
+
+[resource]
+script = ExtResource("1_2tu3g")
+nivel = 2
+muertes = 5

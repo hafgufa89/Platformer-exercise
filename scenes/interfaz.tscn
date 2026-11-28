@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bbchsv51tc8n7"]
+
+[ext_resource type="Script" uid="uid://biunonmram03a" path="res://scenes/interfaz.gd" id="1_8jxbj"]
+[ext_resource type="Theme" uid="uid://d3n5mevrajxrd" path="res://new_theme.tres" id="2_d7cl7"]
+
+[node name="Interfaz" type="CanvasLayer" unique_id=44330198]
+script = ExtResource("1_8jxbj")
+
+[node name="Muertes" type="Label" parent="." unique_id=1031904871]
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 103.0
+offset_bottom = 33.0
+theme = ExtResource("2_d7cl7")
+text = "Muertes: 0"

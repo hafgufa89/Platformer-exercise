@@ -1,0 +1,40 @@
+[gd_scene format=4 uid="uid://btl3ir53uruaq"]
+
+[ext_resource type="TileSet" uid="uid://b420ecwhmd626" path="res://sprites/mazmorra.tres" id="1_hu41r"]
+[ext_resource type="PackedScene" uid="uid://dtagvqse5nc8b" path="res://scenes/bordes.tscn" id="1_qx7wa"]
+[ext_resource type="PackedScene" uid="uid://b43p20cjl3oal" path="res://scenes/monedas.tscn" id="3_imepw"]
+[ext_resource type="PackedScene" uid="uid://bqbcn6enjw8g5" path="res://scenes/moneda.tscn" id="3_tw4up"]
+[ext_resource type="PackedScene" uid="uid://btxq0132seuqe" path="res://scenes/personaje.tscn" id="4_j7cpi"]
+
+[node name="Nivel2" type="Node2D" unique_id=1514791677]
+
+[node name="Fondo" type="TileMapLayer" parent="." unique_id=1280139313]
+z_index = -1
+tile_map_data = PackedByteArray("AAAHAP3/AAAAAAMAAAAGAP3/AAAAAAMAAAAGAPz/AAAAAAMAAAAGAP7/AAAAAAMAAAAHAP7/AAAAAAMAAAD+//3/AAAAAAMAAAD9//3/AAAAAAMAAAD9//z/AAAAAAMAAAD8//z/AAAAAAMAAAD8//3/AAAAAAMAAAD7//3/AAAAAAMAAAD7//7/AAAAAAMAAAD8//7/AAAAAAMAAAD8////AAAAAAMAAAD9//7/AAAAAAMAAAD+//7/AAAAAAMAAAD2//r/AAAAAAMAAAD3//r/AAAAAAMAAAD4//r/AAAAAAMAAAD3//v/AAAAAAMAAAD2//n/AAABAAMAAAAHAPz/AAABAAMAAAD7//z/AAABAAMAAAD8/wAAAAACAAMAAAD8/wEAAAACAAMAAAD8/wIAAAACAAMAAAACAPn/AAACAAMAAAACAPr/AAACAAMAAAACAPv/AAACAAMAAAACAPz/AAACAAMAAAACAP3/AAACAAMAAAACAP7/AAACAAMAAAACAP//AAACAAMAAAACAAAAAAACAAMAAAAIAPn/AAACAAMAAAAIAPr/AAACAAMAAAAIAPv/AAACAAMAAAAIAPz/AAACAAMAAAAIAP3/AAACAAMAAAAIAP7/AAACAAMAAAAIAP//AAACAAMAAAAIAAAAAAACAAMAAAD0//n/AAACAAMAAAD0//r/AAACAAMAAAD0//v/AAACAAMAAAD0//z/AAACAAMAAAA=")
+tile_set = ExtResource("1_hu41r")
+
+[node name="Nivel" type="TileMapLayer" parent="." unique_id=1244074324]
+tile_map_data = PackedByteArray("AAAIAAYAAAADAAEAAAAHAAYAAAADAAEAAAAGAAYAAAABAAAAAAAFAAYAAAABAAAAAAAEAAYAAAADAAEAAAADAAYAAAADAAEAAAACAAYAAAABAAAAAAABAAYAAAABAAAAAAAAAAYAAAADAAEAAAD//wYAAAADAAEAAAD+/wYAAAABAAAAAAD9/wYAAAABAAAAAAD8/wYAAAADAAEAAAD7/wYAAAADAAEAAAD6/wYAAAABAAAAAAD5/wYAAAABAAAAAAD4/wYAAAADAAEAAAD3/wYAAAADAAEAAADz/wUAAAACAAAAAAD0/wUAAAACAAAAAADz/wMAAAACAAAAAAD0/wMAAAACAAAAAADz/wEAAAACAAAAAAD0/wEAAAACAAAAAADz////AAACAAAAAAD0////AAACAAAAAAA=")
+tile_set = ExtResource("1_hu41r")
+
+[node name="Bordes" parent="." unique_id=1287070425 instance=ExtResource("1_qx7wa")]
+
+[node name="Monedas" parent="." unique_id=258544671 instance=ExtResource("3_imepw")]
+
+[node name="Moneda" parent="Monedas" unique_id=837516731 instance=ExtResource("3_tw4up")]
+position = Vector2(-185, 103)
+
+[node name="Moneda2" parent="Monedas" unique_id=1405189380 instance=ExtResource("3_tw4up")]
+position = Vector2(-185, 71)
+
+[node name="Moneda3" parent="Monedas" unique_id=512805382 instance=ExtResource("3_tw4up")]
+position = Vector2(-185, 39)
+
+[node name="Moneda4" parent="Monedas" unique_id=1539234237 instance=ExtResource("3_tw4up")]
+position = Vector2(-185, 7)
+
+[node name="Moneda5" parent="Monedas" unique_id=1241666313 instance=ExtResource("3_tw4up")]
+position = Vector2(-185, -25)
+
+[node name="Personaje" parent="." unique_id=1869338522 instance=ExtResource("4_j7cpi")]
+position = Vector2(178, 95)
